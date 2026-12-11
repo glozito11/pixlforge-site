@@ -25,5 +25,17 @@
 <div class="shots"><img src="../../pins/household-budget-system-course-etsy-pin-1.jpg" alt="Household Budget System: the Monthly Budget page of the budget spreadsheet" width="1000" height="1500" loading="lazy"><img src="../../pins/household-budget-system-course-etsy-pin-2.jpg" alt="Household Budget System: the Monthly Budget page of the budget spreadsheet" width="1000" height="1500" loading="lazy"><img src="../../pins/household-budget-system-course-etsy-pin-3.jpg" alt="Household Budget System: the Monthly Budget page of the budget spreadsheet" width="1000" height="1500" loading="lazy"></div>
 <footer><a href="https://www.etsy.com/listing/4636762284?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=p5_budget_pin_1209">See this listing on Etsy</a> · <a href="../../privacy/">Privacy</a></footer>
 </div>
+<script>
+(function () {
+  var n = new URLSearchParams(location.search).get('pin');
+  if (!/^[0-9]{1,2}$/.test(n || '')) return;
+  var i = document.querySelector('.shots img[src$="-pin-' + n + '.jpg"]');
+  if (!i) return;
+  i.loading = 'eager'; i.parentNode.prepend(i);
+  document.querySelectorAll('a[href*="utm_source="]').forEach(function (a) {
+    var u = new URL(a.href); u.searchParams.set('utm_content', 'pin-' + n); a.href = u.toString();
+  });
+})();
+</script>
 </body>
 </html>
