@@ -35,6 +35,8 @@
   document.querySelectorAll('a[href*="utm_source="]').forEach(function (a) {
     var u = new URL(a.href); u.searchParams.set('utm_content', 'pin-' + n); a.href = u.toString();
   });
+  var b = document.querySelector('a.buy[data-pay-' + n + ']');   // 12-12: this pin's own Whop checkout, so its sales are counted
+  if (b) b.href = b.getAttribute('data-pay-' + n);
 })();
 </script>
 </body>

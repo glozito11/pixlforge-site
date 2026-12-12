@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vintage Post Junk Journal Kit | PIXLFORGE Creative Studio</title>
+<meta name="description" content="Vintage Post Junk Journal Kit: 40 printable pages of aged paper, ledgers, letters, stamps, tickets, tags and labels. PDFs and JPGs, US Letter. Digital download, nothing is shipped.">
+<meta property="og:title" content="Vintage Post Junk Journal Kit">
+<meta property="og:description" content="Vintage Post Junk Journal Kit: 40 printable pages of aged paper, ledgers, letters, stamps, tickets, tags and labels. PDFs and JPGs, US Letter. Digital download, nothing is shipped.">
+<meta property="og:image" content="https://glozito11.github.io/pixlforge-site/pins/vintage-post-junk-journal-kit-pin-1.jpg">
+<link rel="stylesheet" href="../../style.css">
+<style>
+.buy{display:inline-block;margin:18px 0 6px;background:#f1641e;color:#fff;border-radius:999px;padding:14px 28px;text-decoration:none;font-weight:700;font-size:18px}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px;margin-top:22px}
+.shots img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a class="brand" href="../../">PIXLFORGE Creative Studio</a><div class="tag">Instant digital downloads</div></header>
+<h1>Vintage Post Junk Journal Kit</h1>
+<p>Vintage Post Junk Journal Kit: 40 printable pages of aged paper, ledgers, letters, stamps, tickets, tags and labels. PDFs and JPGs, US Letter. Digital download, nothing is shipped.</p>
+<a class="buy" href="https://www.etsy.com/listing/4638598141?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=w9_junk_journal_pin_1212">Buy on Etsy</a>
+<p><small>Sold and delivered through Etsy. You download the files right after checkout.</small></p>
+<div class="shots"><img src="../../pins/vintage-post-junk-journal-kit-pin-1.jpg" alt="Nine pages of a printable vintage junk journal kit: ledger, letter, telegram, stamps, tickets, tags, labels, newspaper and envelope" width="1000" height="1500" loading="lazy"></div>
+<footer><a href="https://www.etsy.com/listing/4638598141?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=w9_junk_journal_pin_1212">See this listing on Etsy</a> · <a href="../../privacy/">Privacy</a></footer>
+</div>
+<script>
+(function () {
+  var n = new URLSearchParams(location.search).get('pin');
+  if (!/^[0-9]{1,2}$/.test(n || '')) return;
+  var i = document.querySelector('.shots img[src$="-pin-' + n + '.jpg"]');
+  if (!i) return;
+  i.loading = 'eager'; i.parentNode.prepend(i);
+  document.querySelectorAll('a[href*="utm_source="]').forEach(function (a) {
+    var u = new URL(a.href); u.searchParams.set('utm_content', 'pin-' + n); a.href = u.toString();
+  });
+  var b = document.querySelector('a.buy[data-pay-' + n + ']');   // 12-12: this pin's own Whop checkout, so its sales are counted
+  if (b) b.href = b.getAttribute('data-pay-' + n);
+})();
+</script>
+</body>
+</html>
